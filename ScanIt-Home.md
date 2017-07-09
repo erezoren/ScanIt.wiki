@@ -17,7 +17,7 @@ The application is used for managing party invitations.
 
 # Usage:
 
-### Main screen:
+**### Main screen:**
 
 When opened the main screen will look like that:
 
@@ -34,3 +34,6 @@ When an invalid bar-code will be read the screen will show an error message, in 
 When an already scanned valid bar-code will be read the screen will show a warning message, in orange BG:
 
 ![Main Used](https://lh3.googleusercontent.com/fePP25rldaq0vd8O48FMcgp-2ykVfYB-GxnC56fPXqGZGt-_m13DlQ1enevP6ZDhKy-aBiaVnBbzHylWPdYstxg9hU9Ch7a2pjRZDtSn9Dd2MHOBptZU3XKacefy7uneNHe2vybn8ChSw1ac3jvWnlhrbwE0NSrAxYi_URL0M3ad_qLFdHyro70MLtcVdDjWpI9UXyj2IurFJGp4Us1ewXdC4INPqn3a8sBB_92mZX6512s7MukxMvOjfNCtBX15dwKokKonjVsqzkXQlbFfHe42ESCr4EyI7TK_g1XFceuOLen7rooGn9sXEuNtqYKC62s1xpamVwfWWtcEkTIQ9l9XGNpoFrs_dfwQJKILdDHvTUQTIpcdc-XBcdMdhAfzTVbBRrJEvhZGaO8TxLL9p5HwBPSt3QQAPjJYeB3mKyu26_YLbBFGJTChBRS4p67s5lFgSvbchgD7UNp7DwfX_f5nMfqVUHBERBcyXkOF5a1CGYrwsZ89Knlg5BvTwYR-m90m0oZn899y1iUh9NS472IUZCwYV86blkc2e6hPeFtLeiBRqGMTe_YGb_WCMntde4bWYTZaqa8SkC2BojN4OGfWCab6Rp-HPRcZg35re228Isa0MuaTp-6j=w513-h470-no)
+
+
+**### Import invitations screen:**
